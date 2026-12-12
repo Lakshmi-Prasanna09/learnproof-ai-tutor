@@ -10,8 +10,3 @@ LearnProof 🚀
 ​Frontend & Architecture: Bolt.new / React / TypeScript / Tailwind CSS
 ​AI Engine: Google Gemini (gemini-3.5-flash-lite)
 ​Audio/Speech: Web Speech API
-​👥 Team Infinity
-​Deshetti Srihasini (Team Captain)
-​Gundapaneni Lakshmi Prasanna
-​Pasham Sravya
-​Vaishnavi Reddy
